@@ -30,4 +30,17 @@ SQLite is used to store expense details.
 python app.py
 
 ## Conclusion
-This project demonstrates Python programming, database integration, CRUD operations, exception handling and logging.
+This project demonstrates Python programming, database integration, CRUD operations, exception handling and logging. 
+## Project Testing
+
+The Expense Tracker project was successfully executed using Google Colab.
+
+### Test Cases
+1. Add Expense – Tested successfully.
+2. View Expenses – Tested successfully.
+3. Update Expense – Tested successfully.
+4. Delete Expense – Tested successfully.
+5. Exit – Tested successfully.
+
+### Result
+All the above operations were tested successfully. The project is working as expected.
